@@ -9,8 +9,8 @@ Groundtruth is a beginner-friendly RAG evaluation platform. It will help measure
 - [x] Initial project structure
 - [x] Python environment instructions
 - [x] Git ignore rules for secrets and local artifacts
-- [ ] Add a small set of licensed sample PDFs and record their sources
-- [ ] Create and verify the local Python environment
+- [x] Add a small set of licensed sample PDFs and record their sources
+- [x] Create the local Python environment and install Phase 1 dependencies
 
 ## Architecture
 
